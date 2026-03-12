@@ -28,12 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            mybutton = new Button();
+            SuspendLayout();
+            // 
+            // mybutton
+            // 
+            mybutton.Location = new Point(257, 158);
+            mybutton.Name = "mybutton";
+            mybutton.Size = new Size(178, 63);
+            mybutton.TabIndex = 0;
+            mybutton.Text = "ㅋㅋ 잡아봐";
+            mybutton.UseVisualStyleBackColor = true;
+            mybutton.Click += button1_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(mybutton);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button mybutton;
     }
 }
